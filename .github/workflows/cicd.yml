@@ -54,8 +54,8 @@ jobs:
           file: ./Dockerfile
           push: true
           tags: |
-            ${{ secrets.DOCKER_USERNAME }}/nirbhay_practice:latest
-            ${{ secrets.DOCKER_USERNAME }}/nirbhay_practice:${{ github.sha }}
+            ${{ secrets.DOCKER_USERNAME }}/cicd_practice:latest
+            ${{ secrets.DOCKER_USERNAME }}/cicd_practice:${{ github.sha }}
       
       - name: Image digest
         run: echo ${{ steps.docker-build.outputs.digest }}

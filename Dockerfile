@@ -3,7 +3,7 @@ WORKDIR /app
 COPY . /app
 RUN pip install -r requirements.txt
 EXPOSE 5000
-CMD [ "python" "application.py" ]
+CMD [ "python", "application.py" ]
 
 # use the official python image for the docker hub
 # set the workig dir
