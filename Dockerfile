@@ -1,7 +1,7 @@
-FROM python:3.9-slim  
-WORKDIR /app  
+FROM python:3.9-slim
+WORKDIR /app
 COPY . /app
-RUN pip install -r requirements.txt
+RUN pip install --default-timeout=420 --retries=5 -r requirements.txt
 EXPOSE 5000
 CMD [ "python", "application.py" ]
 
